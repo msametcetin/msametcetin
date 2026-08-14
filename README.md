@@ -1,10 +1,3 @@
-<!--
-IMPORTANT:
-Replace ONLY the two placeholder URLs below:
-YOUR_LINKEDIN_URL
-YOUR_MEDIUM_URL
--->
-
 <p align="center">
   <img src="./assets/cyber-profile.gif" width="100%" alt="Mustafa Samet Çetin cyber security profile animation" />
 </p>
@@ -27,10 +20,10 @@ YOUR_MEDIUM_URL
   <a href="https://github.com/msametcetin">
     <img src="./assets/github-link.svg" width="31%" alt="GitHub" />
   </a>
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="https://www.linkedin.com/in/mustafasametcetin/">
     <img src="./assets/linkedin-link.svg" width="31%" alt="LinkedIn" />
   </a>
-  <a href="YOUR_MEDIUM_URL">
+  <a href="https://medium.com/@m.sametcetin">
     <img src="./assets/medium-link.svg" width="31%" alt="Medium" />
   </a>
 </p>
